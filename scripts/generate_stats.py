@@ -39,8 +39,8 @@ def overview_svg(rows):
         lines.append(f'<text x="850" y="{y}" text-anchor="end" class="value">{escape(str(value))}</text>')
         y += 38
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270">
-<defs><linearGradient id="bg"><stop stop-color="#172554"/><stop offset="1" stop-color="#111827"/></linearGradient></defs>
-<style>.title{{font:700 25px Arial;fill:#fff}}.label{{font:16px Arial;fill:#cbd5e1}}.value{{font:bold 17px Arial;fill:#60a5fa}}.note{{font:12px Arial;fill:#94a3b8}}</style>
+<defs><linearGradient id="bg"><stop stop-color="#7F1D1D"/><stop offset="1" stop-color="#111827"/></linearGradient></defs>
+<style>.title{{font:700 25px Arial;fill:#fff}}.label{{font:16px Arial;fill:#cbd5e1}}.value{{font:bold 17px Arial;fill:#f87171}}.note{{font:12px Arial;fill:#94a3b8}}</style>
 <rect width="100%" height="100%" rx="18" fill="url(#bg)" stroke="#334155"/>
 <text x="48" y="55" class="title">Resumen de GitHub</text>
 {''.join(lines)}
@@ -49,7 +49,7 @@ def overview_svg(rows):
 
 def languages_svg(languages):
     total = sum(languages.values())
-    palette = ["#3b82f6", "#22c55e", "#f59e0b", "#a78bfa", "#f472b6", "#14b8a6", "#fb7185", "#94a3b8"]
+    palette = ["#991B1B", "#22c55e", "#f59e0b", "#a78bfa", "#f472b6", "#14b8a6", "#fb7185", "#94a3b8"]
     parts = []
     top = languages.most_common(8)
     if total:
@@ -67,8 +67,8 @@ def languages_svg(languages):
     else:
         parts.append('<text x="45" y="110" class="label">Todavía no hay datos de lenguajes para mostrar.</text>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290">
-<defs><linearGradient id="bg"><stop stop-color="#172554"/><stop offset="1" stop-color="#111827"/></linearGradient></defs>
-<style>.title{{font:700 25px Arial;fill:#fff}}.label{{font:16px Arial;fill:#cbd5e1}}.value{{font:bold 16px Arial;fill:#60a5fa}}.note{{font:12px Arial;fill:#94a3b8}}</style>
+<defs><linearGradient id="bg"><stop stop-color="#7F1D1D"/><stop offset="1" stop-color="#111827"/></linearGradient></defs>
+<style>.title{{font:700 25px Arial;fill:#fff}}.label{{font:16px Arial;fill:#cbd5e1}}.value{{font:bold 16px Arial;fill:#f87171}}.note{{font:12px Arial;fill:#94a3b8}}</style>
 <rect width="100%" height="100%" rx="18" fill="url(#bg)" stroke="#334155"/>
 <text x="45" y="52" class="title">Lenguajes por tamaño de código</text>
 {''.join(parts)}
